@@ -1,0 +1,11 @@
+{
+  "name": "gymflow-tokens",
+  "version": "1.0.0",
+  "description": "Design tokens i tests d'accessibilitat per a GymFlow",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

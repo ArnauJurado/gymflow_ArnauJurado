@@ -1,0 +1,24 @@
+{
+  "name": "gymflow_arnaujurado",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArnauJurado/gymflow_ArnauJurado.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ArnauJurado/gymflow_ArnauJurado/issues"
+  },
+  "homepage": "https://github.com/ArnauJurado/gymflow_ArnauJurado#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
