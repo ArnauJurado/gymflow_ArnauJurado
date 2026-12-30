@@ -1,0 +1,12 @@
+/* Generat per scripts/tokens-css.mjs. No l'editis a mà: canvia el tokens.json. */
+@theme {
+  --color-primary: #0B6E4F;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #FF7A3D;
+  --color-on-secondary: #1C1B1F;
+  --color-surface: #FAFAF7;
+  --color-on-surface: #1C1B1F;
+  --color-outline: #74777F;
+  --color-error: #B3261E;
+  --color-on-error: #FFFFFF;
+}

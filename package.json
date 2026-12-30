@@ -6,6 +6,7 @@
   "scripts": {
     "test": "jest"
   },
+  "jest": { "roots": ["<rootDir>/tests"] },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ArnauJurado/gymflow_ArnauJurado.git"
